@@ -6,7 +6,9 @@ import com.shopease.exception.ShopException;
 import com.shopease.model.Cart;
 import com.shopease.model.CartItem;
 import com.shopease.model.Product;
+import org.springframework.stereotype.Service;
 
+@Service
 public class CartService {
     private final ProductService productService;
     private final Cart cart = new Cart();

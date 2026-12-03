@@ -10,10 +10,12 @@ import com.shopease.model.OrderItem;
 import com.shopease.model.Product;
 import com.shopease.payment.PaymentMethod;
 import com.shopease.repository.OrderRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
 import java.util.List;
 
+@Service
 public class OrderService {
     private final ProductService productService;
     private final OrderRepository orderRepository;
