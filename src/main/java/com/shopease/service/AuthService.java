@@ -4,7 +4,9 @@ import com.shopease.exception.AuthenticationException;
 import com.shopease.exception.ShopException;
 import com.shopease.model.Customer;
 import com.shopease.repository.CustomerRepository;
+import org.springframework.stereotype.Service;
 
+@Service
 public class AuthService {
     private final CustomerRepository customerRepository;
 

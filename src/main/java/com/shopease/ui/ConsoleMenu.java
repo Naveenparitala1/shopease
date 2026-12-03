@@ -13,10 +13,12 @@ import com.shopease.service.AuthService;
 import com.shopease.service.CartService;
 import com.shopease.service.OrderService;
 import com.shopease.service.ProductService;
+import org.springframework.stereotype.Component;
 
 import java.util.List;
 import java.util.Scanner;
 
+@Component
 public class ConsoleMenu {
     private static final double DEMO_WALLET_BALANCE = 500.00;
 

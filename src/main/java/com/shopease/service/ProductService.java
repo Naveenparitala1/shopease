@@ -3,10 +3,12 @@ package com.shopease.service;
 import com.shopease.exception.ProductNotFoundException;
 import com.shopease.model.Product;
 import com.shopease.repository.ProductRepository;
+import org.springframework.stereotype.Service;
 
 import java.util.Comparator;
 import java.util.List;
 
+@Service
 public class ProductService {
     private final ProductRepository productRepository;
 
